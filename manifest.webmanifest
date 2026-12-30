@@ -1,0 +1,16 @@
+{
+  "name": "The Europe Project 2027",
+  "short_name": "Europe 2027",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eee8dc",
+  "theme_color": "#eee8dc",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
